@@ -1,8 +1,16 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: linear-gradient(135deg, #ffb6e6 0%, #ff5ecf 50%, #ffb86b 100%);
+  --foreground: #3a223a;
+  --chrome: linear-gradient(90deg, #f5f5fa 0%, #bdbdc7 100%);
+  --lux-glow: 0 2px 24px 0 #ff5ecf33, 0 1.5px 8px 0 #ffb86b66;
+  --lux-border: 1.5px solid #ff5ecf;
+  --lux-card-bg: linear-gradient(120deg, rgba(255, 230, 245, 0.96) 60%, rgba(255, 220, 240, 0.92) 100%);
+  --lux-accent: #ff5ecf;
+  --lux-accent2: #ffb86b;
+  --lux-accent3: #f5f5fa;
+  --font-sans: 'Geist', 'Orbitron', 'Segoe UI', 'Arial', sans-serif;
 }
 
 @theme inline {
@@ -14,13 +22,31 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: linear-gradient(135deg, #3a223a 0%, #ff5ecf 100%);
+    --foreground: #ffe6f7;
+    --lux-card-bg: linear-gradient(120deg, rgba(80, 48, 60, 0.92) 60%, rgba(255, 94, 207, 0.18) 100%);
+    --chrome: linear-gradient(90deg, #bdbdc7 0%, #ffb6e6 100%);
+    --lux-accent: #ff5ecf;
+    --lux-accent2: #ffb86b;
+    --lux-accent3: #bdbdc7;
   }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  min-height: 100vh;
+  background-attachment: fixed;
+  background-size: cover;
+  letter-spacing: 0.01em;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  background: #f5f5fa;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(120deg, #ffb6e6 0%, #ff5ecf 60%, #ffb86b 100%);
+  border-radius: 8px;
 }

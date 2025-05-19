@@ -1,4 +1,33 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SongMatch
+
+A professional, aesthetic Next.js app to find songs matching a vibe, mood, or reference using OpenAI.
+
+## Setup
+
+1. Copy `.env.example` to `.env.local` and add your OpenAI API key:
+
+```
+OPENAI_API_KEY=sk-...
+```
+
+2. Install dependencies:
+
+```
+npm install
+```
+
+3. Run the development server:
+
+```
+npm run dev
+```
+
+4. Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+---
+
+- Built with Next.js App Router, Tailwind CSS, and OpenAI API
+- Ready for Vercel deployment (no server-only code outside /api)
 
 ## Getting Started
 
